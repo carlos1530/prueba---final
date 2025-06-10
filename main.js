@@ -10,10 +10,7 @@ function validarLogin() {
     if (usuario === usuarioValido && contrasena === contrasenaValida) {
         mensajeError.textContent="¡Login exitoso!";
         mensajeError.style.color="green";
-        Array.from(formulario.elements).forEach(element => {
-            element.disabled = true;
-        });
-
+   
         setTimeout(()=>{
         window.location.href="about_me.html";
         },1000);
